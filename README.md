@@ -140,7 +140,7 @@ Créditos y recursos de terceros
 
 Herramientas de inteligencia artificial
 
-- Claude (Anthropic): apoyo para entender conceptos, revisar y corregir errores del código en Python y C++, y ayudar con la redacción de la documentación, incluido este README. [completar aquí: detallar partes específicas]
+- Claude (Anthropic): apoyo para entender conceptos, revisar y corregir errores del código en Python y C++, y ayudar con la redacción de la documentación, incluido este README.
 - ChatGPT (OpenAI): ayuda con el diseño de colores de la interfaz (fondo azul oscuro, botones azules, fichas roja y amarilla).
 
 Librerías
