@@ -156,12 +156,11 @@ Librerías
   - iomanip: alinear las columnas del ranking con setw.
   - cstdlib: convertir el total de jugadas a número con atoi.
   - string: usar el tipo string (en nodo.h).
-- No usamos la librería csv de Python: el historial lo escribimos y leemos con open() y split(",").
 - No usamos librerías externas que haya que instalar con pip.
 
 Recursos visuales
 
-La estructura del menú y del juego (pantallas, botones, tablero y funcionamiento) la hicimos nosotros. Solo el diseño de colores contó con ayuda de ChatGPT, como se indica arriba. [completar aquí: si usamos imágenes, íconos o fuentes de otro lugar, poner su origen].
+La estructura del menú y del juego (pantallas, botones, tablero y funcionamiento) la hicimos nosotros. Solo el diseño de colores contó con ayuda de ChatGPT, como se indica arriba.
 
 
 Licencia
