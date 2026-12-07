@@ -1,8 +1,8 @@
 # Conecta 4 — Proyecto Integrador
 
-Carrera: Ingeniería en Inteligencia Artificial · Primer semestre
-Asignaturas del proyecto integrador: Lógica de Programación · Fundamentos de Algoritmos y Estructuras de Datos · Álgebra Lineal Aplicada · Ingeniería y Pensamiento Humano · Comunicación Efectiva
-Equipo: Equipo nro. 8
+**Carrera:** Ingeniería en Inteligencia Artificial · Primer semestre
+**Asignaturas del proyecto integrador:** Lógica de Programación · Fundamentos de Algoritmos y Estructuras de Datos · Álgebra Lineal Aplicada · Ingeniería y Pensamiento Humano · Comunicación Efectiva
+**Equipo:** Equipo nro. 8
 **Integrantes:** Martin Recalde · Matias Campaña · Mateo Taez
 **Profesor/a:** [completar aquí]
 
@@ -164,3 +164,4 @@ La estructura del menú y del juego (pantallas, botones, tablero y funcionamient
 ## Licencia
 
 Este proyecto se distribuye bajo la **Licencia MIT** (código abierto). Cualquier persona puede usar, copiar y modificar el código, siempre que se mantenga el aviso de autoría. El texto completo está en el archivo [`LICENSE`](./LICENSE).
+
